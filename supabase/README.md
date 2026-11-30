@@ -26,6 +26,7 @@ applies the reviewed ownership and naming fixes on top of it.
 | `19_trials.sql` | Registered trials from ClinicalTrials.gov: tables `pc_trial`, `pc_trial_device`, `pc_trial_vendor` and `pc_device_trials`, `pc_vendor_trials`, `pc_trial_lookup`. Import the three CSVs after the first run. Run before `05` |
 | `20_site_notes.sql` | The public corrections log (`pc_corrections`) and release notes (`pc_release_notes`). Holds its own rows; add a row and rerun |
 | `21_phase9_functions.sql` | Search grouped by brand and owner (`pc_search_groups`), sites by country for a product code (`pc_code_sites`), compare 2 to 5 companies (`pc_vendor_compare_many`) and the page-cache warm-up (`pc_cache_warm`, run by hand after an update). Functions only, no tables. Run after `05` |
+| `22_sitemap.sql` | `pc_sitemap_pages()`: every product and parent-company page for sitemap.xml, with the latest release date. Functions only, no tables. Run after `12` |
 | `12_curated_fixes.sql` | Reviewed fixes on top of the imported data, each with its public source: company splits and merges, ownership changes, parents, segments, Medicare mappings. Run after every import and `07`, then rerun `05` |
 
 ## Page cache
